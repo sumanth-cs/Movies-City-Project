@@ -11,7 +11,7 @@ export default function Header() {
                 <Link to="/"><img className="header_icon" src={logo} alt="" /></Link>
                 <Link to="/movies/popular"><span>Popular</span></Link>
                 <Link to="/movies/top_rated"><span>Top Rated</span></Link>
-                <Link to="/movies/upcoming"><span>Book a Ticket</span></Link>
+                <Link to="/movies/upcoming"><span>upcoming</span></Link>
             </div>
             <div className="header_right">
 
